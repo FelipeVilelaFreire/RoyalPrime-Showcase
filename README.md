@@ -49,13 +49,13 @@ It is a real product in production, used by a real business.
 <table>
   <tr>
     <td width="66%"><img src="img/home.png" alt="Store landing page"><br><sub><b>Landing:</b> the store's first impression</sub></td>
-    <td width="34%" rowspan="2"><img src="img/mobile-home.png" alt="Store on mobile"><br><sub><b>Mobile:</b> made for ordering from the phone</sub></td>
+    <td width="34%" rowspan="2"><img src="img/mobile-home.png" alt="Catalog on mobile"><br><sub><b>Mobile:</b> made for ordering from the phone</sub></td>
   </tr>
   <tr>
-    <td><img src="img/cortes.png" alt="Product catalog with category filters"><br><sub><b>Catalog:</b> cuts by category, with prices per kilo</sub></td>
+    <td><img src="img/cortes.png" alt="Product catalog with brand filters"><br><sub><b>Catalog:</b> 290+ products, filtered by brand</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="img/home-scroll2.png" alt="How ordering works"><br><sub><b>How it works:</b> explore, build your selection, talk to the store</sub></td>
+    <td colspan="2"><img src="img/produtos.png" alt="Product grid with filters and prices"><br><sub><b>Products:</b> filters by category, sale unit and price, with prices per kilo or unit</sub></td>
   </tr>
 </table>
 
